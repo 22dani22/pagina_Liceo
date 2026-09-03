@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Técnico en Programación - Liceo Comercial de Talcahuano</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Ruta relativa al CSS general -->
+    <link rel="stylesheet" href="../css/estilos.css">
+
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- NAVBAR INTEGRADA (COMPONENTE REUTILIZABLE) -->
+    <liceo-navbar></liceo-navbar>
+
+    <!-- 1. ENCABEZADO / HERO -->
+    <section class="hero-especialidad text-white py-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark fw-bold text-uppercase px-3 py-2 rounded-pill mb-3 shadow-sm">
+                        Especialidad Técnico Profesional
+                    </span>
+                    <h1 class="fw-extrabold mb-3">Técnico en Programación</h1>
+                    <p class="text-white-50 mb-4">
+                        Formamos técnicos capacitados en el desarrollo de software, aplicaciones web, gestión de bases de datos y soporte informático con enfoque práctico en la industria digital.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-3 shadow-sm">
+                            <i class="bi bi-envelope-check-fill me-2"></i>Consultar por Admisión
+                        </a>
+                        <a href="#plan-estudios" class="btn btn-outline-light btn-lg fw-semibold px-4 rounded-3">
+                            Ver Malla Curricular
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="p-4 bg-white bg-opacity-10 rounded-4 border border-white border-opacity-20 backdrop-blur">
+                        <i class="bi bi-code-slash text-warning display-1"></i>
+                        <h5 class="fw-bold mt-2">Duración</h5>
+                        <p class="small text-white-50 m-0">2 Años (3° y 4° Medio) + Práctica Profesional de 450 horas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PERFIL DE EGRESO Y COMPETENCIAS -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Perfil Profesional</span>
+                    <h2 class="fw-bold text-dark mt-2 mb-3">¿Qué aprenderás en esta especialidad?</h2>
+                    <p class="text-secondary">
+                        El egresado de la especialidad de Programación del Liceo Comercial de Talcahuano posee competencias fundamentales para resolver problemas tecnológicos mediante la creación e implementación de soluciones de software eficientes.
+                    </p>
+                    
+                    <div class="d-flex flex-column gap-3 mt-4">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-primary-subtle text-primary fs-5">
+                                <i class="bi bi-check-lg"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Desarrollo Web Frontend y Backend</h6>
+                                <p class="small text-muted mb-0">Creación de sitios web dinámicos, adaptables y aplicaciones interactivas con tecnologías estándar de la industria.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-success-subtle text-success fs-5">
+                                <i class="bi bi-database-check"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Gestión y Modelado de Bases de Datos</h6>
+                                <p class="small text-muted mb-0">Diseño, administración y consulta de bases de datos relacionales asegurando la integridad de la información.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-warning-subtle text-warning-emphasis fs-5">
+                                <i class="bi bi-shield-lock"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Soporte Técnico y Redes Locales</h6>
+                                <p class="small text-muted mb-0">Diagnóstico, mantenimiento de hardware/software y configuración de redes computacionales básicas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="bg-light p-4 rounded-4 border border-light-subtle">
+                        <h5 class="fw-bold text-dark mb-3"><i class="bi bi-briefcase-fill text-primary me-2"></i>Campo Laboral</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Empresas de desarrollo de software y agencias digitales.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Departamentos de Informática / TI en instituciones públicas y privadas.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Soporte técnico computacional independiente y libre ejercicio.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Continuidad de estudios en Institutos Profesionales (IP) y Universidades.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PLAN DE ESTUDIOS / MALLA CURRICULAR -->
+    <section id="plan-estudios" class="py-5 bg-light border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Estructura Académica</span>
+                <h2 class="fw-bold text-dark mt-2">Plan de Estudios Diferenciado</h2>
+                <p class="text-muted mx-auto measure-medium">
+                    Módulos prácticos dictados en laboratorios equipados durante 3° y 4° año medio.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 3° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">3° Año Medio</h4>
+                            <span class="badge bg-dark">Módulos Base</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Análisis y Diseño de Aplicaciones</h6>
+                                <small class="text-muted">Lógica de programación, diagramado de flujos y algoritmos básicos.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Programación Básica</h6>
+                                <small class="text-muted">Sintaxis fundamental, estructuras de control y desarrollo de software básico.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Bases de Datos Relacionales</h6>
+                                <small class="text-muted">Creación de tablas, modelos entidad-relación y consultas SQL.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">4° Año Medio</h4>
+                            <span class="badge bg-warning text-dark fw-bold">Avanzado & Práctica</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Desarrollo de Aplicaciones Web</h6>
+                                <small class="text-muted">Creación de sitios dinámicos integrando HTML, CSS, JavaScript y servidores.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Programación Avanzada u Objetos</h6>
+                                <small class="text-muted">POO, resolución de software complejo e integración de servicios.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Emprendimiento y Empleabilidad</h6>
+                                <small class="text-muted">Formulación de proyectos tecnológicos, preparación laboral y ética profesional.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. LLAMADO A LA ACCIÓN (CTA) -->
+    <section class="cta-section py-5 text-white text-center">
+        <div class="container py-3">
+            <h3 class="fw-bold mb-2">¿Quieres estudiar la especialidad de Programación?</h3>
+            <p class="text-white-50 mx-auto measure-medium mb-4">
+                Resuelve todas tus dudas sobre el proceso de matrícula, vacantes y convenios con instituciones superiores.
+            </p>
+            <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-pill shadow">
+                <i class="bi bi-chat-dots-fill me-2"></i>Contactar con Admisión
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                    <p class="m-0 small text-secondary">© 2026 Liceo Comercial de Talcahuano. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="../contacto.html" class="text-secondary text-decoration-none small me-3">Contacto</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Ubicación</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap y Componentes -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/components.js"></script>
+</body>
+
+</html>

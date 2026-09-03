@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liceo Comercial de Talcahuano - Sitio Oficial</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- 1. NAVBAR COMPLETA -->
+    <liceo-navbar></liceo-navbar>
+
+    <!-- 2. HERO BANNER -->
+    <section class="hero-poster py-5 position-relative overflow-hidden">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+
+                <!-- Columna Izquierda: Mensaje Principal -->
+                <div class="col-lg-7">
+                    <span class="badge bg-warning text-dark fw-bold text-uppercase px-3 py-2 rounded-pill mb-3 shadow-sm">
+                        <i class="bi bi-star-fill me-1"></i> Educación Técnico-Profesional
+                    </span>
+                    <h1 class="hero-title fw-extrabold mb-3">
+                        Liderando la formación comercial del Biobío
+                    </h1>
+                    <p class="hero-copy mb-4">
+                        Formamos profesionales capacitados para afrontar los desafíos del mundo laboral con herramientas técnicas modernas, valores e innovación tecnológica.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#especialidades" class="btn btn-warning btn-lg fw-bold text-dark px-4 py-3 rounded-3 shadow-sm">
+                            Explorar Especialidades <i class="bi bi-arrow-down-short ms-1"></i>
+                        </a>
+                       
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Comunidad LCT -->
+                <div class="col-lg-5">
+                    <div class="bg-white rounded-4 shadow-lg p-4 border border-1 border-light-subtle">
+                        <div class="text-center mb-4">
+                            <div class="community-icon bg-warning text-dark rounded-circle d-inline-flex align-items-center justify-content-center p-3 mb-2 shadow-sm">
+                                <i class="bi bi-shield-check fs-2"></i>
+                            </div>
+                            <h4 class="fw-bold mb-1 section-copy">Comunidad LCT</h4>
+                            <p class="small text-secondary m-0">Acceso directo a plataformas institucionales</p>
+                        </div>
+
+                        <!-- Grilla de Accesos Directos -->
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <a href="notas.html" class="btn btn-dark w-100 py-3 d-flex flex-column align-items-center justify-content-center text-white text-decoration-none rounded-3 h-100 shadow-sm">
+                                    <i class="bi bi-check2-square text-warning fs-3 mb-1"></i>
+                                    <span class="fw-semibold small">Portal Notas</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="cra.html" class="btn btn-dark w-100 py-3 d-flex flex-column align-items-center justify-content-center text-white text-decoration-none rounded-3 h-100 shadow-sm">
+                                    <i class="bi bi-book text-warning fs-3 mb-1"></i>
+                                    <span class="fw-semibold small">Biblioteca CRA</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="reglamentos.html" class="btn btn-dark w-100 py-3 d-flex flex-column align-items-center justify-content-center text-white text-decoration-none rounded-3 h-100 shadow-sm">
+                                    <i class="bi bi-file-text text-warning fs-3 mb-1"></i>
+                                    <span class="fw-semibold small">Reglamentos</span>
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="horarios.html" class="btn btn-dark w-100 py-3 d-flex flex-column align-items-center justify-content-center text-white text-decoration-none rounded-3 h-100 shadow-sm">
+                                    <i class="bi bi-clock-history text-warning fs-3 mb-1"></i>
+                                    <span class="fw-semibold small">Horarios</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BOTONES DE ACCESO RÁPIDO (RECURSOS / CONVENIOS / ACLE) -->
+    <section class="py-4 bg-white border-bottom">
+        <div class="container text-center">
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#infraestructura" class="btn btn-primary btn-lg rounded-pill px-4 fw-semibold shadow-sm">
+                    <i class="bi bi-building me-2"></i> Implementación y Recursos
+                </a>
+                <a href="#" class="btn btn-light border btn-lg rounded-pill px-4 fw-semibold shadow-sm">
+                    <i class="bi bi-handshake me-2"></i> Convenios con Instituciones
+                </a>
+                <a href="#" class="btn btn-light border btn-lg rounded-pill px-4 fw-semibold shadow-sm">
+                    <i class="bi bi-trophy me-2"></i> Actividades (ACLE)
+                </a>
+            </div>
+        </div>
+    </section>
+        <!-- aqui noticias -->
+
+    <!-- 4. NOTICIAS -->
+    <section id="noticias" class="news-section py-5 border-top border-bottom">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+                <h2 class="news-heading fw-bold m-0">Noticias</h2>
+                <a href="#noticias" class="news-view-all mt-3 mt-md-0">
+                    Ver todo <span class="news-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                </a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-xl-3">
+                    <article class="news-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=80" alt="Estudiantes participando en una actividad escolar">
+                        <div class="news-content">
+                            <h3 class="news-title">Estudiantes del LCT destacan en actividades de aprendizaje y colaboración</h3>
+                            <p class="news-date">3 septiembre 2026</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-3">
+                    <article class="news-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Grupo de estudiantes reunidos">
+                        <div class="news-content">
+                            <h3 class="news-title">Comunidad escolar prepara nuevos proyectos para este semestre</h3>
+                            <p class="news-date">28 agosto 2026</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-3">
+                    <article class="news-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=700&q=80" alt="Edificio de una institución educativa">
+                        <div class="news-content">
+                            <h3 class="news-title">Liceo fortalece sus espacios para la formación técnico-profesional</h3>
+                            <p class="news-date">19 agosto 2026</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-3">
+                    <article class="news-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Estudiantes en una actividad académica">
+                        <div class="news-content">
+                            <h3 class="news-title">Talleres y especialidades abren nuevas oportunidades para nuestros alumnos</h3>
+                            <p class="news-date">12 agosto 2026</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ESPECIALIDADES -->
+    <section id="especialidades" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill uppercase">
+                    Oferta Académica 2026
+                </span>
+                <h2 class="fw-bold text-dark mt-2">Nuestras Especialidades</h2>
+                <p class="text-muted mx-auto measure-medium">
+                    Especialidades orientadas a la inserción laboral inmediata y continuidad de estudios superiores.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 1. Contabilidad -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 card-specialty rounded-4 overflow-hidden bg-white shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-5">
+                                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Contabilidad">
+                            </div>
+                            <div class="col-sm-7 p-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-primary-subtle text-primary mb-2">Comercial</span>
+                                    <h4 class="fw-bold mb-2 text-dark">Técnico en Contabilidad</h4>
+                                    <p class="text-muted small mb-3">
+                                        Formación integral en gestión financiera, balances, auditorías y normativas tributarias.
+                                    </p>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm rounded-3 w-fit fw-semibold">
+                                    Ver Malla Curricular <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Administración RR.HH -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 card-specialty rounded-4 overflow-hidden bg-white shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-5">
+                                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Administración RRHH">
+                            </div>
+                            <div class="col-sm-7 p-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-primary-subtle text-primary mb-2">Gestión</span>
+                                    <h4 class="fw-bold mb-2 text-dark">Administración RR.HH.</h4>
+                                    <p class="text-muted small mb-3">
+                                        Gestión de capital humano, contratos, cálculo de remuneraciones y legislación laboral.
+                                    </p>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm rounded-3 w-fit fw-semibold">
+                                    Ver Malla Curricular <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Administración Logística -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 card-specialty rounded-4 overflow-hidden bg-white shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-5">
+                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Logística">
+                            </div>
+                            <div class="col-sm-7 p-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-primary-subtle text-primary mb-2">Operaciones</span>
+                                    <h4 class="fw-bold mb-2 text-dark">Administración Logística</h4>
+                                    <p class="text-muted small mb-3">
+                                        Control de inventarios, gestión de bodega, abastecimiento y cadena de distribución.
+                                    </p>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm rounded-3 w-fit fw-semibold">
+                                    Ver Malla Curricular <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Programación -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 card-specialty rounded-4 overflow-hidden bg-white shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-5">
+                                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Programación">
+                            </div>
+                            <div class="col-sm-7 p-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Tecnología</span>
+                                    <h4 class="fw-bold mb-2 text-dark">Técnico en Programación</h4>
+                                    <p class="text-muted small mb-3">
+                                        Desarrollo de software, sitios web, bases de datos y soporte a redes computacionales.
+                                    </p>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm rounded-3 w-fit fw-semibold">
+                                    Ver Malla Curricular <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. INFRAESTRUCTURA VISUAL -->
+    <section id="infraestructura" class="py-5 bg-white border-top">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
+                <div>
+                    <h3 class="fw-bold text-dark m-0">Nuestra Infraestructura</h3>
+                    <p class="text-muted small m-0 mt-1">Espacios modernos y equipados para el desarrollo de los alumnos.</p>
+                </div>
+                <a href="#" class="btn btn-sm btn-outline-secondary mt-3 mt-md-0">Ver Galería Completa</a>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="facility-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=500&q=80" alt="Patio Techado">
+                        <div class="facility-overlay">
+                            <div>
+                                <i class="bi bi-building fs-5 text-warning mb-1 d-block"></i>
+                                <h6 class="facility-title fw-bold m-0 text-white">Patio Techado / Gimnasio</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="facility-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?auto=format&fit=crop&w=500&q=80" alt="Comedor">
+                        <div class="facility-overlay">
+                            <div>
+                                <i class="bi bi-cup-hot fs-5 text-warning mb-1 d-block"></i>
+                                <h6 class="facility-title fw-bold m-0 text-white">Comedor Institucional</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="facility-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=500&q=80" alt="Laboratorios">
+                        <div class="facility-overlay">
+                            <div>
+                                <i class="bi bi-pc-display fs-5 text-warning mb-1 d-block"></i>
+                                <h6 class="facility-title fw-bold m-0 text-white">5 Laboratorios Computacionales y 3 de especialidades</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="facility-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=500&q=80" alt="Biblioteca">
+                        <div class="facility-overlay">
+                            <div>
+                                <i class="bi bi-book fs-5 text-warning mb-1 d-block"></i>
+                                <h6 class="facility-title fw-bold m-0 text-white">Biblioteca CRA</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                    <p class="m-0 small text-secondary">© 2026 Liceo Comercial de Talcahuano. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-secondary text-decoration-none small me-3">Reglamentos</a>
+                    <a href="#" class="text-secondary text-decoration-none small me-3">Cuenta Pública</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Ubicación</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/components.js"></script>
+</body>
+
+</html>
