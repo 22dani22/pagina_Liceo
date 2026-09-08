@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Técnico en Administración Logística - Liceo Comercial de Talcahuano</title>
+    <!-- Favicon / Logo de la pestaña -->
+    <link rel="icon" type="image/png" href="../img/logo.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Hoja de estilos global -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- NAVBAR INTEGRADA (COMPONENTE REUTILIZABLE) -->
+    <liceo-navbar></liceo-navbar>
+
+    <!-- 1. ENCABEZADO / HERO -->
+    <section class="hero-especialidad py-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark fw-bold text-uppercase px-3 py-2 rounded-pill mb-3 shadow-sm">
+                        Especialidad Técnico Profesional
+                    </span>
+                    <h1 class="fw-bold mb-3 text-white">Técnico en Administración Mención Logística</h1>
+                    <p class="fs-5 text-white-75 mb-4">
+                        Formamos técnicos capacitados en la gestión integral de la cadena de suministro, control de inventarios, almacenamiento, transporte y distribución eficiente de bienes e insumos.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-3 shadow-sm">
+                            <i class="bi bi-envelope-check-fill me-2"></i>Consultar por Admisión
+                        </a>
+                        <a href="#plan-estudios" class="btn btn-outline-light btn-lg fw-semibold px-4 rounded-3">
+                            Ver modulo TP 
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="p-4 backdrop-card rounded-4">
+                        <i class="bi bi-box-seam-fill text-warning display-1"></i>
+                        <h5 class="fw-bold mt-2 text-white">Duración</h5>
+                        <p class="small text-white-100 m-0">2 Años (3° y 4° Medio) + Práctica Profesional de 450 horas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PERFIL DE EGRESO Y COMPETENCIAS -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Perfil Profesional</span>
+                    <h2 class="fw-bold text-dark mt-2 mb-3">¿Qué aprenderás en esta especialidad?</h2>
+                    <p class="text-secondary">
+                        El egresado de la especialidad de Logística domina la administración operativa del movimiento de carga, optimización de espacios de almacenamiento y aplicación de tecnologías aplicadas a la trazabilidad de productos.
+                    </p>
+                    
+                    <div class="d-flex flex-column gap-3 mt-4">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-primary-subtle text-primary fs-5">
+                                <i class="bi bi-clipboard-data-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Control de Inventarios y Almacenamiento</h6>
+                                <p class="small text-muted mb-0">Recepción, verificación, codificación y acopio eficiente de existencias en centros de distribución y bodegas.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-success-subtle text-success fs-5">
+                                <i class="bi bi-truck"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Gestión de Transporte y Distribución</h6>
+                                <p class="small text-muted mb-0">Planificación de rutas de despacho, coordinación de flota terrestre y logística de última milla.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-warning-subtle text-warning-emphasis fs-5">
+                                <i class="bi bi-file-earmark-text-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Documentación Logística y Comercio Exterior</h6>
+                                <p class="small text-muted mb-0">Emisión de guías de despacho, facturas, control de trazabilidad y tramitación aduanera básica.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="bg-light p-4 rounded-4 border border-light-subtle">
+                        <h5 class="fw-bold text-dark mb-3"><i class="bi bi-briefcase-fill text-primary me-2"></i>Campo Laboral</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Centros de distribución, bodegas automatizadas y tiendas del retail.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Empresas de transporte de carga terrestre, marítima y aérea.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Puertos, agencias de aduana y recintos extraportuarios de la zona.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Departamentos de compras, abastecimiento y operaciones en empresas públicas y privadas.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PLAN DE ESTUDIOS / MALLA CURRICULAR -->
+    <section id="plan-estudios" class="py-5 bg-light border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Estructura Académica</span>
+                <h2 class="fw-bold text-dark mt-2">Plan de Estudios Diferenciado</h2>
+                <p class="text-muted small mx-auto measure-medium">
+                    Módulos aplicados con software especializado e infraestructura orientada al sector industrial y comercial.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 3° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">3° Año Medio</h4>
+                            <span class="badge bg-dark">Módulos Base</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Recepción y Almacenamiento de Mercaderías</h6>
+                                <small class="text-muted">Procedimientos de ingreso, apilamiento, orden y seguridad de existencias.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Control de Inventarios</h6>
+                                <small class="text-muted">Sistemas de rotación de stock (FIFO/LIFO), conteos físicos y registros digitales.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Procesamiento de Información Logística</h6>
+                                <small class="text-muted">Manejo de planillas de cálculo, WMS y comunicación operativa interna.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">4° Año Medio</h4>
+                            <span class="badge bg-warning text-dark fw-bold">Avanzado & Práctica</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Operaciones de Transporte y Distribución</h6>
+                                <small class="text-muted">Cálculo de volúmenes de carga, diseño de rutas y preparación de despachos.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Comercio Exterior y Normativa Aduanera</h6>
+                                <small class="text-muted">Conceptos de importación/exportación, Incoterms y trámites de aduana.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Emprendimiento y Empleabilidad</h6>
+                                <small class="text-muted">Desarrollo de proyectos de innovación comercial, competencias laborales y ética profesional.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. LLAMADO A LA ACCIÓN (CTA) -->
+    <section class="cta-section py-5 text-white text-center">
+        <div class="container py-3">
+            <h3 class="fw-bold mb-2">¿Quieres estudiar Administración Mención Logística?</h3>
+            <p class="text-white-75 mx-auto mb-4 measure-medium">
+                Infórmate sobre el proceso de admisión, infraestructura y convenios de práctica profesional en el sector portuario e industrial.
+            </p>
+            <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-pill shadow">
+                <i class="bi bi-chat-dots-fill me-2"></i>Contactar con Admisión
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                    <p class="m-0 small text-secondary">© 2026 Liceo Comercial de Talcahuano. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="../contacto.html" class="text-secondary text-decoration-none small me-3">Contacto</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Ubicación</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap y Componentes -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/components.js"></script>
+</body>
+
+</html>

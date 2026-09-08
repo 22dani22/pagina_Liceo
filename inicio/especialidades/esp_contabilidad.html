@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Técnico en Contabilidad - Liceo Comercial de Talcahuano</title>
+    
+    <!-- FAVICON (Logo en la pestaña) -->
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Hoja de estilos global -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- NAVBAR INTEGRADA (COMPONENTE REUTILIZABLE) -->
+    <liceo-navbar></liceo-navbar>
+
+    <!-- 1. ENCABEZADO / HERO -->
+    <section class="hero-especialidad py-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark fw-bold text-uppercase px-3 py-2 rounded-pill mb-3 shadow-sm">
+                        Especialidad Técnico Profesional
+                    </span>
+                    <h1 class="fw-bold mb-3 text-white">Técnico en Contabilidad</h1>
+                    <p class="fs-5 text-white-75 mb-4">
+                        Formamos técnicos capacitados en la gestión de registros financieros, cumplimiento de obligaciones tributarias, liquidación de remuneraciones y aplicación de software especializado para la toma de decisiones empresariales.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-3 shadow-sm">
+                            <i class="bi bi-envelope-check-fill me-2"></i>Consultar por Admisión
+                        </a>
+                        <a href="#plan-formativo" class="btn btn-outline-light btn-lg fw-semibold px-4 rounded-3">
+                            Ver modulos TP
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="p-4 backdrop-card rounded-4">
+                        <i class="bi bi-calculator-fill text-warning display-1"></i>
+                        <h5 class="fw-bold mt-2 text-white">Duración</h5>
+                        <p class="small text-white-75 m-0">2 Años (3° y 4° Medio) + Práctica Profesional de 450 horas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PERFIL DE EGRESO Y COMPETENCIAS -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Perfil Profesional</span>
+                    <h2 class="fw-bold text-dark mt-2 mb-3">¿Qué aprenderás en Contabilidad?</h2>
+                    <p class="text-secondary">
+                        El egresado de Contabilidad domina la elaboración de balances, el procesamiento digital de la información financiera y el cumplimiento riguroso de la normativa tributaria y laboral vigente.
+                    </p>
+                    
+                    <div class="d-flex flex-column gap-3 mt-4">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-primary-subtle text-primary fs-5">
+                                <i class="bi bi-receipt-cutoff"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Gestión Tributaria y Libros Contables</h6>
+                                <p class="small text-muted mb-0">Declaración de impuestos (F29/F22), manejo de plataforma SII, facturación electrónica y registro de compras y ventas.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-success-subtle text-success fs-5">
+                                <i class="bi bi-cash-stack"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Remuneraciones y Legislación Laboral</h6>
+                                <p class="small text-muted mb-0">Confección de contratos, liquidaciones de sueldo, finiquitos y pago de cotizaciones previsionales en Previred.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="icon-badge bg-warning-subtle text-warning-emphasis fs-5">
+                                <i class="bi bi-file-earmark-spreadsheet-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Software Contable y Excel Financiero</h6>
+                                <p class="small text-muted mb-0">Uso de sistemas ERP contables, automatización de libros financieros y análisis de estados contables mediante planillas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="bg-light p-4 rounded-4 border border-light-subtle">
+                        <h5 class="fw-bold text-dark mb-3"><i class="bi bi-briefcase-fill text-primary me-2"></i>Campo Laboral</h5>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Oficinas y consultoras de asesoría contable y tributaria.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Departamentos de finanzas, tesorería y contabilidad en empresas privadas.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Instituciones bancarias, financieras y sector público.
+                            </li>
+                            <li class="d-flex align-items-center gap-2 small text-secondary">
+                                <i class="bi bi-arrow-right-circle-fill text-primary"></i> Ejercicio libre de la profesión realizando asesorías independientes a PyMEs.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PLAN FORMATIVO / MÓDULOS TÉCNICOS -->
+    <section id="plan-formativo" class="py-5 bg-light border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">Estructura Académica</span>
+                <h2 class="fw-bold text-dark mt-2">Plan Formativo Técnico Profesional</h2>
+                <p class="text-muted small mx-auto measure-medium">
+                    Módulos prácticos enfocado en competencias laborales requeridas por el mercado financiero y tributario.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 3° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">3° Año Medio</h4>
+                            <span class="badge bg-dark">Fundamentos Contables</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Procesos Administrativos y Contables</h6>
+                                <small class="text-muted">Análisis de cuentas, contabilización de operaciones diarias y elaboración de asientos contables.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Legislación Laboral y Contratación</h6>
+                                <small class="text-muted">Normativa del Código del Trabajo, jornadas laborales y elaboración de documentación del personal.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Aplicaciones Informáticas para la Contabilidad</h6>
+                                <small class="text-muted">Manejo intermedio de hojas de cálculo, confección de bases de datos y registros digitales.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4° MEDIO -->
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 border border-light-subtle h-100 shadow-sm">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                            <h4 class="fw-bold m-0 text-dark">4° Año Medio</h4>
+                            <span class="badge bg-warning text-dark fw-bold">Especialización & Práctica</span>
+                        </div>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Contabilidad y Declaración Tributaria</h6>
+                                <small class="text-muted">Cálculo de IVA, PPM, impuesto a la renta y tramitación en portal del Servicio de Impuestos Internos (SII).</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Cálculo de Remuneraciones y Cotizaciones</h6>
+                                <small class="text-muted">Liquidaciones de sueldo complejas, leyes sociales y procesamiento en Previred.</small>
+                            </div>
+                            <div class="p-3 bg-light rounded-3 card-modulo">
+                                <h6 class="fw-bold m-0 text-primary">Auditoria y Software Contable ERP</h6>
+                                <small class="text-muted">Uso de sistemas informáticos integrados (ERP) para Balances Generales y Estados de Resultados.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. LLAMADO A LA ACCIÓN (CTA) -->
+    <section class="cta-section py-5 text-white text-center">
+        <div class="container py-3">
+            <h3 class="fw-bold mb-2">¿Quieres estudiar Técnico en Contabilidad?</h3>
+            <p class="text-white-75 mx-auto mb-4 measure-medium">
+                Conoce el proceso de admisión, laboratorios de computación equipados y nuestros convenios para tu práctica profesional.
+            </p>
+            <a href="../contacto.html" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-pill shadow">
+                <i class="bi bi-chat-dots-fill me-2"></i>Contactar con Admisión
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                    <p class="m-0 small text-secondary">© 2026 Liceo Comercial de Talcahuano. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="../contacto.html" class="text-secondary text-decoration-none small me-3">Contacto</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Ubicación</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap y Componentes -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/components.js"></script>
+</body>
+
+</html>
