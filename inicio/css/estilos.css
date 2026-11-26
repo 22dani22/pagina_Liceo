@@ -325,7 +325,7 @@ body .display-6 {
 }
 
 .department-group-placeholder::before {
-    content: "Foto grupal próximamente";
+    content: "";
     position: absolute;
     top: 50%;
     right: 0;
@@ -405,14 +405,14 @@ body .display-6 {
 }
 
 .department-team-row-pie .department-team-member img {
-    height: 220px;
+    height: 105px;
     border-width: 3px;
 }
 
 .department-team-row-pie .department-team-member h2 {
     margin-top: 0.5rem;
-    padding: 0.3rem;
-    font-size: 0.85rem !important;
+    padding: 0.25rem 0.2rem;
+    font-size: 0.72rem !important;
 }
 
 .department-team-member {
@@ -573,7 +573,7 @@ body .display-6 {
     }
 
     .department-team-row-pie .department-team-member img {
-        height: 220px;
+        height: 150px;
     }
 
     .department-team-member-placeholder {
@@ -707,4 +707,27 @@ body .display-6 {
 
 .document-actions .btn {
     min-height: 44px;
+}
+
+.hero-title {
+    font-size: 3rem !important;
+}
+
+.document-card h3 {
+    font-size: 1.35rem !important;
+}
+
+.document-card p,
+.document-actions .btn {
+    font-size: 1.05rem !important;
+}
+
+@media (max-width: 575px) {
+    .hero-title {
+        font-size: 2.25rem !important;
+    }
+
+    .document-card h3 {
+        font-size: 1.25rem !important;
+    }
 }
