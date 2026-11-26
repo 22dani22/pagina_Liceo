@@ -3,9 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Documentos</title>
+    <title>Documentos Institucionales | Liceo Comercial de Talcahuano</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-    
+
+<body class="bg-light text-dark">
+    <liceo-navbar></liceo-navbar>
+
+    <header class="hero-poster py-5 position-relative overflow-hidden">
+        <div class="container py-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark fw-bold text-uppercase px-3 py-2 rounded-pill mb-3 shadow-sm">
+                        <i class="bi bi-folder2-open me-1"></i> Transparencia institucional
+                    </span>
+                    <h1 class="hero-title fw-bold mb-3">Documentos Institucionales</h1>
+                    <p class="hero-copy mb-0 measure-wide">
+                        Consulta los reglamentos y documentos oficiales del liceo. Puedes abrir cada PDF directamente desde el sitio o descargar una copia.
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="bg-white rounded-4 shadow-lg p-4 text-center">
+                        <div class="community-icon bg-warning text-dark rounded-circle d-inline-flex align-items-center justify-content-center p-3 mb-2 shadow-sm">
+                            <i class="bi bi-file-earmark-pdf fs-2"></i>
+                        </div>
+                        <h2 class="fw-bold section-copy mb-1">7 documentos</h2>
+                        <p class="text-secondary mb-0">Disponibles para consulta y descarga.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 rounded-pill">
+                        Biblioteca oficial
+                    </span>
+                    <h2 class="fw-bold text-dark mt-2">Reglamentos y proyectos educativos</h2>
+                    <p class="text-muted mx-auto measure-medium mb-0">
+                        Selecciona un documento para visualizarlo en una nueva pestaña o guardarlo en tu dispositivo.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/RICE-2024-2025.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-file-earmark-text-fill"></i></div>
+                                <span class="document-format">PDF · 133 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-warning text-dark align-self-start mb-2">Convivencia escolar</span>
+                                <h3 class="fw-bold mb-2">Reglamento Interno y de Convivencia Escolar 2026</h3>
+                                <p class="text-muted mb-4">Normativa sobre convivencia, derechos, deberes, medidas formativas y procedimientos institucionales.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/RICE-2024-2025.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/RICE-2024-2025.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/protocolo-deprevenciondenunciaeinvestigaciondelacosolaboralyviolenciaeneltrabajo.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-shield-check"></i></div>
+                                <span class="document-format">PDF · 41 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-primary-subtle text-primary align-self-start mb-2">Prevención y denuncia</span>
+                                <h3 class="fw-bold mb-2">Protocolo de Prevención, Denuncia e Investigación</h3>
+                                <p class="text-muted mb-4">Protocolo municipal sobre acoso laboral, sexual y violencia en el trabajo.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/protocolo-deprevenciondenunciaeinvestigaciondelacosolaboralyviolenciaeneltrabajo.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/protocolo-deprevenciondenunciaeinvestigaciondelacosolaboralyviolenciaeneltrabajo.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/Formulario-de-Denuncia-Acoso-Laboral-Acoso-Sexual-y-Violencia-en-el-Trabajo.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-envelope-exclamation-fill"></i></div>
+                                <span class="document-format">PDF · 4 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-warning text-dark align-self-start mb-2">Formulario de denuncia</span>
+                                <h3 class="fw-bold mb-2">Formulario de Denuncia Acoso Laboral, Acoso Sexual y Violencia en el Trabajo</h3>
+                                <p class="text-muted mb-4">Formulario para denunciar acoso laboral, acoso sexual y violencia en el trabajo.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/Formulario-de-Denuncia-Acoso-Laboral-Acoso-Sexual-y-Violencia-en-el-Trabajo.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/Formulario-de-Denuncia-Acoso-Laboral-Acoso-Sexual-y-Violencia-en-el-Trabajo.pdf" download="Formulario-de-Denuncia-Acoso-Laboral-Acoso-Sexual-y-Violencia-en-el-Trabajo.pdf" class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/Reglamento-Evaluacion2025.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-clipboard2-check-fill"></i></div>
+                                <span class="document-format">PDF · 17 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-primary-subtle text-primary align-self-start mb-2">Evaluación 2025</span>
+                                <h3 class="fw-bold mb-2">Reglamento Interno de Evaluación y Promoción</h3>
+                                <p class="text-muted mb-4">Calificaciones, promoción, asistencia y procedimientos de evaluación diferenciada.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/Reglamento-Evaluacion2025.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/Reglamento-Evaluacion2025.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/Reglamento-dual.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-person-workspace"></i></div>
+                                <span class="document-format">PDF · 9 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-primary-subtle text-primary align-self-start mb-2">Formación dual</span>
+                                <h3 class="fw-bold mb-2">Reglamento de Formación Profesional Dual</h3>
+                                <p class="text-muted mb-4">Regula la participación de estudiantes, liceo, empresas y maestros guía.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/Reglamento-dual.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/Reglamento-dual.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/Reglamento-depracticasTP.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-journal-check"></i></div>
+                                <span class="document-format">PDF · 9 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-primary-subtle text-primary align-self-start mb-2">Práctica y titulación</span>
+                                <h3 class="fw-bold mb-2">Reglamento Interno de Práctica y Titulación</h3>
+                                <p class="text-muted mb-4">Horas de práctica, supervisión, aprobación y procesos de titulación.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/Reglamento-depracticasTP.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/Reglamento-depracticasTP.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="document-card card h-100 rounded-4 overflow-hidden bg-white shadow-sm" tabindex="0" data-document-url="documentos/PEI.pdf">
+                            <div class="document-card-header">
+                                <div class="document-icon"><i class="bi bi-buildings-fill"></i></div>
+                                <span class="document-format">PDF · 28 páginas</span>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <span class="badge bg-primary-subtle text-primary align-self-start mb-2">Gestión educativa</span>
+                                <h3 class="fw-bold mb-2">Proyecto Educativo Institucional</h3>
+                                <p class="text-muted mb-4">Misión, visión, sellos educativos, objetivos, metas y lineamientos del liceo.</p>
+                                <div class="document-actions mt-auto d-grid d-sm-flex gap-2">
+                                    <a href="documentos/PEI.pdf" target="_blank" rel="noopener" class="btn btn-primary fw-semibold flex-grow-1">
+                                        <i class="bi bi-eye me-1"></i> Ver documento
+                                    </a>
+                                    <a href="documentos/PEI.pdf" download class="btn btn-outline-dark fw-semibold flex-grow-1">
+                                        <i class="bi bi-download me-1"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-light py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                    <p class="m-0 small text-secondary">© 2026 Liceo Comercial de Talcahuano. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="contacto.html" class="text-secondary text-decoration-none small me-3">Solicitar información</a>
+                    <a href="index.html" class="text-secondary text-decoration-none small">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/components.js"></script>
+    <script>
+        document.querySelectorAll('.document-card').forEach(function (card) {
+            card.addEventListener('click', function (event) {
+                if (event.target.closest('a')) {
+                    return;
+                }
+                window.open(card.dataset.documentUrl, '_blank', 'noopener');
+            });
+
+            card.addEventListener('keydown', function (event) {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    window.open(card.dataset.documentUrl, '_blank', 'noopener');
+                }
+            });
+        });
+    </script>
 </body>
 </html>

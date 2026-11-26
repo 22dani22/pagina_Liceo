@@ -117,7 +117,18 @@ class LiceoNavbar extends HTMLElement {
 
 
                         <li class="nav-item"><a class="nav-link" href="${siteRoot}documentos.html">Documentos</a></li>
-                        
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="intranetDrop" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Intranet
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg rounded-3" aria-labelledby="intranetDrop">
+                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-person-badge me-2 text-warning"></i>Gestión de pases</a></li>
+                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-book me-2 text-warning"></i>Gestión de biblioteca</a></li>
+                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-pc-display me-2 text-warning"></i>Gestión de laboratorios</a></li>
+                            </ul>
+                        </li>
+
                         <li class="nav-item"><a class="nav-link" href="${siteRoot}contacto.html">Contacto</a>
                         </li>
                     </ul>
