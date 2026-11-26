@@ -258,6 +258,337 @@ body .display-6 {
     color: #ffffff;
 }
 
+.laboratory-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Plantilla visual para las páginas de departamentos */
+.department-hero {
+    min-height: 760px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-blue);
+    background-image: linear-gradient(135deg, var(--color-blue) 0%, #e2e8f0 100%);
+    background-position: center;
+    background-size: cover;
+}
+
+.department-hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 2.5rem;
+    padding: 4rem 0;
+}
+
+.department-hero > .container {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.department-group-column {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 1rem 2.5rem rgba(11, 25, 44, 0.22);
+    background-image: url("../departamentos/img/ciencias/Grup_Ciencias.JPG");
+    background-position: 50% center;
+    background-size: cover;
+}
+
+.department-group-column::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 42%, rgba(11, 25, 44, 0.92) 100%);
+    pointer-events: none;
+}
+
+.department-group-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.department-group-placeholder {
+    background-image: linear-gradient(135deg, #426f9d 0%, #172b4d 100%);
+}
+
+.department-group-placeholder::before {
+    content: "Foto grupal próximamente";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    left: 0;
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    transform: translateY(-50%);
+}
+
+.department-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    padding: 2rem;
+    color: var(--color-navy);
+}
+
+.department-group-content {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    color: #ffffff;
+}
+
+.department-group-content .badge {
+    border-left: 4px solid #ffc107;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #ffffff !important;
+    font-size: clamp(0.95rem, 1.5vw, 1.25rem);
+    letter-spacing: 0.04em;
+    padding-left: 0.75rem !important;
+}
+
+.department-hero-content h1 {
+    color: var(--color-navy);
+    font-size: clamp(2.5rem, 6vw, 5rem) !important;
+    line-height: 1.05;
+}
+
+.department-group-content h1,
+.department-group-content p {
+    color: #ffffff !important;
+}
+
+.department-hero-content p {
+    max-width: 650px;
+    color: var(--color-navy);
+}
+
+.department-hero-media {
+    width: 100%;
+    max-width: none;
+    height: 560px;
+    object-fit: cover;
+    border: 8px solid rgba(255, 255, 255, 0.72);
+    border-radius: 1rem;
+}
+
+.department-team-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
+
+.department-team-row-four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.department-team-row-pie {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.department-team-row-pie .department-team-member img {
+    height: 220px;
+    border-width: 3px;
+}
+
+.department-team-row-pie .department-team-member h2 {
+    margin-top: 0.5rem;
+    padding: 0.3rem;
+    font-size: 0.85rem !important;
+}
+
+.department-team-member {
+    min-width: 0;
+    text-align: center;
+    color: var(--color-navy);
+}
+
+.department-team-member img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.72);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.75rem 1.5rem rgba(11, 25, 44, 0.18);
+}
+
+.department-team-member h2 {
+    margin: 0.75rem 0 0;
+    padding: 0.4rem 0.5rem;
+    font-size: var(--size-title);
+    font-weight: 700;
+    color: #ffffff;
+    background: rgba(11, 25, 44, 0.88);
+    border-radius: 0.5rem;
+    text-shadow: 0 2px 5px rgba(11, 25, 44, 0.7);
+    line-height: 1.25;
+}
+
+.department-team-member-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 390px;
+    padding: 1rem;
+    color: rgba(255, 255, 255, 0.72);
+    background: rgba(23, 43, 77, 0.52);
+    border: 3px dashed rgba(255, 255, 255, 0.72);
+    border-radius: 0.75rem;
+}
+
+.department-team-member-placeholder div {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.department-team-member-placeholder h2 {
+    margin-top: 1rem;
+    background: transparent;
+}
+
+.department-section {
+    padding: 5rem 0;
+}
+
+.department-section:nth-of-type(even) {
+    background-color: #f4f7fa;
+}
+
+.department-photo {
+    min-height: 260px;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.25rem;
+    color: #ffffff;
+    background-color: var(--color-blue);
+    background-position: center;
+    background-size: cover;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.department-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 35%, rgba(11, 25, 44, 0.82));
+}
+
+.department-photo-wrap {
+    position: relative;
+}
+
+.department-photo-label {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-weight: 700;
+}
+
+.department-person-card {
+    height: 100%;
+    border: 1px solid rgba(11, 25, 44, 0.1);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 0.5rem 1.5rem rgba(11, 25, 44, 0.08);
+}
+
+.department-person-card .department-photo {
+    border-radius: 0;
+}
+
+@media (max-width: 991px) {
+    .department-hero {
+        min-height: auto;
+    }
+
+    .department-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 3rem 0;
+    }
+
+    .department-group-column {
+        min-height: clamp(420px, 62vw, 560px);
+    }
+
+    .department-team-member img {
+        height: clamp(280px, 38vw, 360px);
+    }
+
+    .department-team-member-placeholder {
+        min-height: clamp(280px, 38vw, 360px);
+    }
+}
+
+@media (max-width: 767px) {
+    .department-hero > .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .department-hero-content {
+        padding: 1.5rem;
+    }
+
+    .department-hero-media {
+        height: 380px;
+    }
+
+    .department-group-column {
+        min-height: 460px;
+        background-position: 35% center;
+    }
+
+    .department-team-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .department-team-member img {
+        height: 240px;
+    }
+
+    .department-team-row-pie {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .department-team-row-pie .department-team-member img {
+        height: 220px;
+    }
+
+    .department-team-member-placeholder {
+        min-height: 240px;
+    }
+
+    .department-team-member h2 {
+        font-size: 0.95rem !important;
+    }
+
+    .department-section {
+        padding: 3.5rem 0;
+    }
+}
+
 .facility-overlay h6 {
     font-size: var(--size-content) !important;
     line-height: 1.35;

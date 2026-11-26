@@ -101,46 +101,25 @@ class LiceoNavbar extends HTMLElement {
                                 Departamentos
                             </a>
                             <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-departamentos border-0 shadow-lg rounded-3" aria-labelledby="departamentosDrop">
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/lenguaje.html">Lenguaje</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/matematicas.html">Matemáticas</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/historia.html">Historia y Geografía</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/ciencias.html">Ciencias</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/area-tp.html">Área TP</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/artes.html">Artes</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/religion.html">Religión</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/educacion-fisica.html">Educación Física</a></li>
-                                <li><a class="dropdown-item" href="${siteRoot}departamentos/pie.html">P.I.E</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Lenguaje.html">Lenguaje</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Matematicas.html">Matemáticas</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Historia.html">Historia y Geografía</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Ciencias.html">Ciencias</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/TP.html">Área TP</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Artes.html">Artes</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Religio.html">Religión</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/Ed_fisica.html">Educación Física</a></li>
+                                <li><a class="dropdown-item" href="${siteRoot}departamentos/PIE.html">P.I.E</a></li>
                             </ul>
                         </li>
 
                         <li class="nav-item"><a class="nav-link" href="${siteRoot}talleres_acle.html">Talleres ACLE</a></li>
 
-                        <!-- Dropdown de Documentos -->
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="documentosDrop" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Documentos
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg rounded-3" aria-labelledby="documentosDrop">
-                                <li><a class="dropdown-item py-2" href="${siteRoot}pei.html"><i class="bi bi-file-earmark-text me-2 text-warning"></i>P.E.I</a></li>
-                                <li><a class="dropdown-item py-2" href="${siteRoot}convivencia.html"><i class="bi bi-shield-check me-2 text-warning"></i>Reglamento de Convivencia Escolar</a></li>
-                                <li><a class="dropdown-item py-2" href="${siteRoot}protocolo-violencia.html"><i class="bi bi-exclamation-triangle me-2 text-warning"></i>Protocolo Violencia en el Trabajo</a></li>
-                                <li><a class="dropdown-item py-2" href="${siteRoot}formulario-denuncia.html"><i class="bi bi-file-earmark-medical me-2 text-warning"></i>Formulario de Denuncia</a></li>
-                                <!-- Submenú para Reglamentos 2025 -->
-                                <li class="dropdown-submenu">
-                                    <a class="dropdown-item py-2 d-flex align-items-center justify-content-between" href="#">
-                                        <span><i class="bi bi-folder2-open me-2 text-warning"></i>Reglamentos 2025</span>
-                                        <i class="bi bi-chevron-right ms-2 small text-white-50"></i>
-                                    </a>
-                                    <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg rounded-3">
-                                        <li><a class="dropdown-item py-2" href="${siteRoot}reglamento-interno-2025.html"><i class="bi bi-file-earmark-pdf me-2 text-warning"></i>Reglamento Interno</a></li>
-                                        <li><a class="dropdown-item py-2" href="${siteRoot}reglamento-evaluacion-2025.html"><i class="bi bi-file-earmark-pdf me-2 text-warning"></i>Reglamento de Evaluación</a></li>
-                                        <li><a class="dropdown-item py-2" href="${siteRoot}reglamento-practicas-2025.html"><i class="bi bi-file-earmark-pdf me-2 text-warning"></i>Reglamento de Prácticas</a></li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="${siteRoot}documentos.html">Documentos</a></li>
                         
-                        <li class="nav-item"><a class="nav-link" href="${siteRoot}contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="${siteRoot}contacto.html">Contacto</a>
+                        </li>
                     </ul>
                 </div>
             </div>
