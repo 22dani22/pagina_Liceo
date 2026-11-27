@@ -1,0 +1,4 @@
+# Copias del servidor: contienen claves de MySQL y datos de alumnos
+sitios_web/
+respaldo_bases_web.sql/
+*.sql

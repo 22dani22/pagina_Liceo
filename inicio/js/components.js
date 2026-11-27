@@ -123,9 +123,10 @@ class LiceoNavbar extends HTMLElement {
                                 Intranet
                             </a>
                             <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg rounded-3" aria-labelledby="intranetDrop">
-                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-person-badge me-2 text-warning"></i>Gestión de pases</a></li>
-                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-book me-2 text-warning"></i>Gestión de biblioteca</a></li>
-                                <li><a class="dropdown-item py-2" href="#"><i class="bi bi-pc-display me-2 text-warning"></i>Gestión de laboratorios</a></li>
+                                <li><a class="dropdown-item py-2" href="/liceo_comercial/"><i class="bi bi-person-badge me-2 text-warning"></i>Gestión de pases y atrasos</a></li>
+                                <li><a class="dropdown-item py-2" href="/sistema_biblioteca/"><i class="bi bi-book me-2 text-warning"></i>Gestión de biblioteca</a></li>
+                                <li><a class="dropdown-item py-2" href="/laboratorios/"><i class="bi bi-pc-display me-2 text-warning"></i>Gestión de laboratorios</a></li>
+                                <li><a class="dropdown-item py-2" href="/inventario/"><i class="bi bi-box-seam me-2 text-warning"></i>Inventario</a></li>
                             </ul>
                         </li>
 
