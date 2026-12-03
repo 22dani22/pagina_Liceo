@@ -65,6 +65,13 @@ class LiceoNavbar extends HTMLElement {
                 background-color: rgba(255, 255, 255, 0.12);
                 color: #ffc107 !important;
             }
+            .liceo-intranet-nota {
+                display: block;
+                margin-top: 0.15rem;
+                font-size: 0.72rem;
+                font-weight: 500;
+                color: rgba(255, 255, 255, 0.55);
+            }
         </style>
         <nav class="liceo-navbar navbar navbar-expand-lg navbar-dark sticky-top shadow-sm py-1" style="background-color: #0b192c;">
             <div class="container">
@@ -123,10 +130,10 @@ class LiceoNavbar extends HTMLElement {
                                 Intranet
                             </a>
                             <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg rounded-3" aria-labelledby="intranetDrop">
-                                <li><a class="dropdown-item py-2" href="/liceo_comercial/"><i class="bi bi-person-badge me-2 text-warning"></i>Gestión de pases y atrasos</a></li>
-                                <li><a class="dropdown-item py-2" href="/sistema_biblioteca/"><i class="bi bi-book me-2 text-warning"></i>Gestión de biblioteca</a></li>
-                                <li><a class="dropdown-item py-2" href="/laboratorios/"><i class="bi bi-pc-display me-2 text-warning"></i>Gestión de laboratorios</a></li>
-                                <li><a class="dropdown-item py-2" href="/inventario/"><i class="bi bi-box-seam me-2 text-warning"></i>Inventario</a></li>
+                                <li><a class="dropdown-item py-2" href="/SIAFINAL5.0/index_sesion.php"><i class="bi bi-person-badge me-2 text-warning"></i>Gestión de pases</a></li>
+                                <li><a class="dropdown-item py-2" href="http://192.168.8.162:8081/sistema_biblioteca/" target="_blank" rel="noopener"><i class="bi bi-book me-2 text-warning"></i>Gestión de biblioteca<br><small class="liceo-intranet-nota">Solo red interna del liceo</small></a></li>
+                                <li><a class="dropdown-item py-2" href="http://192.168.8.162:8081/laboratorios/" target="_blank" rel="noopener"><i class="bi bi-pc-display me-2 text-warning"></i>Gestión de laboratorios<br><small class="liceo-intranet-nota">Solo red interna del liceo</small></a></li>
+                                <li><a class="dropdown-item py-2" href="http://192.168.8.162:8081/inventario/" target="_blank" rel="noopener"><i class="bi bi-box-seam me-2 text-warning"></i>Inventario<br><small class="liceo-intranet-nota">Solo red interna del liceo</small></a></li>
                             </ul>
                         </li>
 
