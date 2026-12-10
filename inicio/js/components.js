@@ -79,7 +79,7 @@ class LiceoNavbar extends HTMLElement {
                     <img src="${siteRoot}img/logo.png" class="liceo-logo shadow-sm" alt="Logo del Liceo Comercial de Talcahuano">
                     <div>
                         <span class="fw-bold text-white d-block lh-1">Liceo Comercial de Talcahuano</span>
-                        <small class="liceo-subtitle text-white-50 d-block mt-1">Sergio Moraga Arcil</small>
+                        <small class="liceo-subtitle text-white-50 d-block mt-1">Profesor Sergio Moraga Arcil</small>
                     </div>
                 </a>
                 <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
